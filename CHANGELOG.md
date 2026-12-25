@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.6](https://github.com/unabandoned/combine-source-map/compare/combine-source-map-v1.0.5...combine-source-map-v1.0.6) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#55](https://github.com/unabandoned/combine-source-map/issues/55)) ([e20a2e3](https://github.com/unabandoned/combine-source-map/commit/e20a2e30989c832a0fb7f934503209fa3b417e1e))
+
 ## [1.0.5](https://github.com/unabandoned/combine-source-map/compare/combine-source-map-v1.0.4...combine-source-map-v1.0.5) (2026-09-23)
 
 
